@@ -294,9 +294,9 @@ const filters = ref([
 const conversations = ref([
   {
     id: 1,
-    name: 'Sarah Johnson',
-    email: 'sarah@example.com',
-    avatar: 'https://ui-avatars.com/api/?name=Sarah+Johnson&background=4F46E5&color=fff',
+    name: 'Shajjad islam',
+    email: 'shajjadm39@gmail.com',
+    avatar: 'https://ui-avatars.com/api/?name=Shajjad+Islam&background=4F46E5&color=fff',
     online: true,
     role: 'Product Manager',
     joined: 'Jan 2024',
@@ -309,9 +309,9 @@ const conversations = ref([
   },
   {
     id: 2,
-    name: 'Mike Chen',
+    name: ' Rakib Hasan',
     email: 'mike@example.com',
-    avatar: 'https://ui-avatars.com/api/?name=Mike+Chen&background=10B981&color=fff',
+    avatar: 'https://ui-avatars.com/api/?name=Rakib+Hasan&background=10B981&color=fff',
     online: false,
     role: 'Developer',
     joined: 'Mar 2024',
@@ -324,9 +324,9 @@ const conversations = ref([
   },
   {
     id: 3,
-    name: 'Emma Wilson',
+    name: 'Asif Hasan',
     email: 'emma@example.com',
-    avatar: 'https://ui-avatars.com/api/?name=Emma+Wilson&background=F59E0B&color=fff',
+    avatar: 'https://ui-avatars.com/api/?name=Asif+Hasan&background=F59E0B&color=fff',
     online: true,
     role: 'UX Designer',
     joined: 'Feb 2024',

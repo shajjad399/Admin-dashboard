@@ -54,7 +54,7 @@
             <div class="author">
               <img src="https://ui-avatars.com/api/?name=Sarah+Johnson&background=4F46E5&color=fff" alt="Sarah Johnson">
               <div>
-                <p class="author-name">Sarah Johnson</p>
+                <p class="author-name">Shajjad Islam</p>
                 <p class="author-title">Product Manager</p>
               </div>
             </div>
