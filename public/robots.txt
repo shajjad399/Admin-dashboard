@@ -1,0 +1,19 @@
+# Admin Dashboard - robots.txt
+
+User-agent: *
+
+# ✅ Login page allow
+Allow: /login
+Allow: /
+
+# ❌ Protected pages block - login ছাড়া access নেই তাই crawl করার দরকার নেই
+Disallow: /dashboard
+Disallow: /users
+Disallow: /analytics
+Disallow: /reports
+Disallow: /messages
+Disallow: /settings
+Disallow: /profile
+
+# Sitemap location
+Sitemap: https://yourdomain.com/sitemap.xml
